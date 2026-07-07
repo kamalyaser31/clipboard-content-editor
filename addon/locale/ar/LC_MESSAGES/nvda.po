@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ClipboardContentEditor 1.3.1\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-01-03 00:00+0000\n"
+"Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
+"POT-Creation-Date: 2026-07-07 14:44+0300\n"
 "PO-Revision-Date: 2026-02-19 23:11+0200\n"
 "Last-Translator: Gemini\n"
 "Language-Team: Arabic\n"
@@ -12,181 +12,478 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.8\n"
 
-msgid "Clipboard Content Editor - What's New"
-msgstr "محرر محتوى الحافظة - ما الجديد"
-
-msgid "Clipboard Content Editor - Installation"
-msgstr "محرر محتوى الحافظة - التثبيت"
-
-msgid "Do you want to continue installation or see what's new first?"
-msgstr "هل تريد متابعة التثبيت أم رؤية ما الجديد أولاً؟"
-
-msgid "&See what's new"
-msgstr "&رؤية ما الجديد"
-
-msgid "&Continue Installation"
-msgstr "&متابعة التثبيت"
-
+#: addon\installTasks.py:70 addon\installTasks.py:75 addon\installTasks.py:77
 msgid "What's new information is unavailable."
 msgstr "معلومات ما الجديد غير متوفرة."
 
+#: addon\installTasks.py:83
+msgid "Clipboard Content Editor - What's New"
+msgstr "محرر محتوى الحافظة - ما الجديد"
+
+#: addon\installTasks.py:96
 msgid "&OK"
 msgstr "&موافق"
 
-msgid "Clipboard information: {chars} characters, {words} words, {lines} lines"
-msgstr "معلومات الحافظة: {chars} أحرف، {words} كلمات، {lines} أسطر"
+#: addon\installTasks.py:108
+msgid "Support Clipboard Content Editor Development"
+msgstr "دعم تطوير محرر محتوى الحافظة"
 
-msgid "Clipboard is empty"
-msgstr "الحافظة فارغة"
+#: addon\installTasks.py:114
+msgid ""
+"If you find this addon useful in your work or activities, please consider "
+"supporting its ongoing development. Your support, no matter how small, is "
+"very meaningful in helping develop new features, fix bugs, and maintain the "
+"addon for the future.\n"
+"\n"
+msgstr ""
+"إذا كنت تجد هذه الإضافة مفيدة في عملك أو أنشطتك، يرجى التفكير في دعم تطويرها المستمر. إن دعمك، مهما كان بسيطًا، يحمل أهمية كبيرة في المساعدة على تطوير ميزات جديدة، وإصلاح الأخطاء، وصيانة الإضافة للمستقبل.\n"
+"\n"
+""
 
-msgid "Clipboard Content Editor"
-msgstr "محرر محتوى الحافظة"
+#: addon\installTasks.py:129
+msgid "Copy PayPal Email"
+msgstr "نسخ البريد الإلكتروني للـ PayPal"
 
-msgid "Clipboard content:"
-msgstr "محتوى الحافظة:"
+#: addon\installTasks.py:133
+msgid "Open PayPal Link"
+msgstr "فتح رابط PayPal"
 
-msgid "&Information"
-msgstr "&معلومات"
+#: addon\installTasks.py:137
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1063
+msgid "Close"
+msgstr "إغلاق"
 
-msgid "&Find"
-msgstr "&بحث"
+#: addon\installTasks.py:150
+msgid "Donation email copied successfully."
+msgstr "تم نسخ البريد الإلكتروني للتبرع بنجاح."
 
-msgid "&Replace"
-msgstr "ا&ستبدال"
+#: addon\installTasks.py:153
+msgid "Failed to copy donation email."
+msgstr "فشل نسخ البريد الإلكتروني للتبرع."
 
-msgid "Save (Ctrl+S)"
-msgstr "حفظ (Ctrl+S)"
-
-msgid "Cancel (Esc)"
-msgstr "إلغاء (Esc)"
-
-msgid "Clipboard updated"
-msgstr "تم تحديث الحافظة"
-
-msgid "Failed to update clipboard"
-msgstr "فشل تحديث الحافظة"
-
-msgid "Changes canceled"
-msgstr "تم إلغاء التغييرات"
-
-msgid "You have unsaved changes. Discard them?"
-msgstr "لديك تغييرات غير محفوظة. هل تريد تجاهلها؟"
-
-msgid "Opens a clipboard editor to modify the current clipboard text."
-msgstr "يفتح محرر الحافظة لتعديل نص الحافظة الحالي."
-
-msgid "Shows information about the current clipboard text."
-msgstr "يعرض معلومات حول نص الحافظة الحالي."
-
-msgid "Restores the previous clipboard content from backup."
-msgstr "يستعيد محتوى الحافظة السابق من النسخة الاحتياطية."
-
-msgid "Protect mode is disabled"
-msgstr "وضع الحماية معطل"
-
-msgid "No backup available"
-msgstr "لا توجد نسخة احتياطية متوفرة"
-
-msgid "Previous clipboard restored"
-msgstr "تمت استعادة الحافظة السابقة"
-
-msgid "Failed to restore clipboard"
-msgstr "فشل استعادة الحافظة"
-
-msgid "Find"
-msgstr "بحث"
-
-msgid "Replace"
-msgstr "استبدال"
-
-msgid "Find what"
-msgstr "البحث عن"
-
-msgid "Source text"
-msgstr "النص المصدر"
-
-msgid "Replacement text"
-msgstr "نص الاستبدال"
-
-msgid "Case sensitive"
-msgstr "مطابقة حالة الأحرف"
-
-msgid "Replace whole words only, not part of other words"
-msgstr "استبدال الكلمات بالكامل فقط، وليس جزءاً من كلمات أخرى"
-
-msgid "Find whole words only, not part of other words"
-msgstr "البحث عن الكلمات بالكامل فقط، وليس جزءاً من كلمات أخرى"
-
-msgid "Find next"
-msgstr "بحث عن التالي"
-
-msgid "Replace all"
-msgstr "استبدال الكل"
-
-msgid "Find text is empty"
-msgstr "نص البحث فارغ"
-
-msgid "Text not found"
-msgstr "لم يتم العثور على النص"
-
-msgid "{count} replacements"
-msgstr "{count} عملية استبدال"
-
-msgid "Keep shortcuts active when buttons are hidden in editor"
-msgstr "إبقاء الاختصارات نشطة عندما تكون الأزرار مخفية في المحرر"
-
-msgid "Enable &information button in editor"
-msgstr "تمكين زر ال&معلومات في المحرر"
-
-msgid "Enable &find button in editor"
-msgstr "تمكين زر ال&بحث في المحرر"
-
-msgid "Enable &replace button in editor"
-msgstr "تمكين زر الا&ستبدال في المحرر"
-
-msgid "Enable &protect mode (clipboard backup)"
-msgstr "تمكين وضع ال&حماية (النسخ الاحتياطي للحافظة)"
-
-msgid "Number of backup &levels"
-msgstr "عدد مستويات النسخ الا&حتياطي"
-
-msgid "Save As... (Ctrl+Shift+S)"
-msgstr "حفظ باسم... (Ctrl+Shift+S)"
-
-msgid "Save as"
-msgstr "حفظ باسم"
-
-msgid "Text files (*.txt)|*.txt|All files (*.*)|*.*"
-msgstr "ملفات نصية (*.txt)|*.txt|جميع الملفات (*.*)|*.*"
-
-msgid "File saved"
-msgstr "تم حفظ الملف"
-
-msgid "Error saving file: {error}"
-msgstr "خطأ في حفظ الملف: {error}"
-
-msgid "Enable &sound"
-msgstr "تمكين ال&صوت"
-
+#: addon\installTasks.py:161
 msgid "Clipboard Content Editor Installation"
 msgstr "تثبيت Clipboard Content Editor"
 
-msgid "Welcome to Clipboard Content Editor! Before continuing the installation, what would you like to do?"
-msgstr "مرحبًا بك في Clipboard Content Editor! قبل متابعة التثبيت، ماذا تود أن تفعل؟"
+#. Message
+#: addon\installTasks.py:166
+msgid ""
+"Welcome to Clipboard Content Editor! Before continuing the installation, "
+"what would you like to do?"
+msgstr ""
+"مرحبًا بك في Clipboard Content Editor! قبل متابعة التثبيت، ماذا تود أن تفعل؟"
 
+#. 1. See What's New
+#: addon\installTasks.py:175
 msgid "&1. See What's New"
 msgstr "&1. انظر ما الجديد"
 
+#. 2. Support Development
+#: addon\installTasks.py:180
 msgid "&2. Support Development (Donate)"
 msgstr "&2. دعم التطوير (تبرع)"
 
+#. 3. Continue Installation
+#: addon\installTasks.py:185
 msgid "&3. Continue Installation"
 msgstr "&3. متابعة التثبيت"
 
-msgid "Clipboard information: {chars} characters, {words} words, {lines} lines, {paras} paragraphs"
-msgstr "معلومات الحافظة: {chars} حرفًا، {words} كلمة، {lines} سطرًا، {paras} فقرة"
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:29
+msgid "&Copy to Clipboard"
+msgstr "ن&سخ إلى الحافظة"
 
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:33
+msgid "&Open in Browser"
+msgstr "&فتح في المتصفح"
 
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:36
+msgid "&Close"
+msgstr "إ&غلاق"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:47
+msgid "Text successfully copied."
+msgstr "تم نسخ النص بنجاح."
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:49
+msgid "Failed to copy text."
+msgstr "فشل نسخ النص."
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:94
+#, python-brace-format
+msgid ""
+"Clipboard information: {chars} characters, {words} words, {lines} lines, "
+"{paras} paragraphs"
+msgstr ""
+"معلومات الحافظة: {chars} حرفًا، {words} كلمة، {lines} سطرًا، {paras} فقرة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:108
+msgid "Clipboard is empty"
+msgstr "الحافظة فارغة"
+
+#. Translators: Summary/title for this add-on
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:241
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:507
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:518 buildVars.py:11
+msgid "Clipboard Content Editor"
+msgstr "محرر محتوى الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:254
+msgid "Clipboard content:"
+msgstr "محتوى الحافظة:"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:269
+msgid "&Tools"
+msgstr "أ&دوات"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:272
+msgid "Save (Ctrl+S)"
+msgstr "حفظ (Ctrl+S)"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:274
+msgid "Save As... (Ctrl+Shift+S)"
+msgstr "حفظ باسم... (Ctrl+Shift+S)"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:275
+msgid "Cancel (Esc)"
+msgstr "إلغاء (Esc)"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:308
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1122
+msgid "Clipboard updated"
+msgstr "تم تحديث الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:311
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:314
+msgid "Failed to update clipboard"
+msgstr "فشل تحديث الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:323
+msgid "Save as"
+msgstr "حفظ باسم"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:324
+msgid "Text files (*.txt)|*.txt|All files (*.*)|*.*"
+msgstr "ملفات نصية (*.txt)|*.txt|جميع الملفات (*.*)|*.*"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:333
+msgid "File saved"
+msgstr "تم حفظ الملف"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:337
+#, python-brace-format
+msgid "Error saving file: {error}"
+msgstr "خطأ في حفظ الملف: {error}"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:354
+msgid "&Speech"
+msgstr "ال&نطق"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:355
+msgid "&Information"
+msgstr "&معلومات"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:356
+msgid "&Find"
+msgstr "&بحث"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:357
+msgid "&Replace"
+msgstr "ا&ستبدال"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:359
+msgid "Convert to &uppercase"
+msgstr "تحويل إلى أحرف ك&بيرة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:360
+msgid "Convert to &lowercase"
+msgstr "تحويل إلى أحرف ص&غيرة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:361
+msgid "Convert to &title case"
+msgstr "تحويل إلى حالة ال&عنوان"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:363
+msgid "Trim &whitespace"
+msgstr "تهذيب الفرا&غات"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:364
+msgid "Remove &empty lines"
+msgstr "إزالة السطور ال&فارغة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:365
+msgid "Strip &HTML/Formatting"
+msgstr "تجريد ال&ـ HTML/التنسيق"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:423
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:436
+msgid "Changes canceled"
+msgstr "تم إلغاء التغييرات"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:517
+msgid "You have unsaved changes. Discard them?"
+msgstr "لديك تغييرات غير محفوظة. هل تريد تجاهلها؟"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:592
+msgid "Appended"
+msgstr "تم الإلحاق"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:672
+msgid "Exited Clipboard Content Editor command layer"
+msgstr "تم الخروج من طبقة أوامر محرر محتوى الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:676
+msgid "Activates Clipboard Content Editor command layer"
+msgstr "تنشيط طبقة أوامر محرر محتوى الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:681
+msgid "Enter Clipboard Content Editor command layer. Press F1 for help."
+msgstr "الدخول لطبقة أوامر محرر محتوى الحافظة. اضغط على F1 للمساعدة."
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:712
+msgid "Protect mode is disabled"
+msgstr "وضع الحماية معطل"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:716
+msgid "No backup available"
+msgstr "لا توجد نسخة احتياطية متوفرة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:722
+msgid "Previous clipboard restored"
+msgstr "تمت استعادة الحافظة السابقة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:725
+msgid "Failed to restore clipboard"
+msgstr "فشل استعادة الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:737
+msgid "Append mode on"
+msgstr "وضع الإلحاق قيد التشغيل"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:739
+msgid "Append mode off"
+msgstr "وضع الإلحاق متوقف"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:757
+msgid "Command List"
+msgstr "قائمة الأوامر"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:757
+msgid "Full Documentation"
+msgstr "دليل الاستخدام الكامل"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:758
+msgid " "
+msgstr " "
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:758
+msgid "What do you want to show?"
+msgstr "ماذا تريد أن تعرض؟"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:768
+msgid ""
+"Clipboard Content Editor Command List\n"
+"--------------------\n"
+"F1: Open Command List or Full Documentation\n"
+"A: On / Off Append Mode\n"
+"E: Open Clipboard Editor\n"
+"R: Restore Editor Backup\n"
+"I: Say Clipboard Information\n"
+"S: Speak Clipboard Content\n"
+"H: Open Clipboard History Manager"
+msgstr ""
+"قائمة أوامر محرر محتوى الحافظة\n"
+"--------------------\n"
+"F1: فتح قائمة الأوامر أو دليل الاستخدام الكامل\n"
+"A: تشغيل / إيقاف وضع الإلحاق\n"
+"E: فتح محرر الحافظة\n"
+"R: استعادة النسخة الاحتياطية للمحرر\n"
+"I: نطق معلومات الحافظة\n"
+"S: نطق محتوى الحافظة\n"
+"H: فتح مدير سجل الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:772
+msgid "Clipboard Content Editor Command List"
+msgstr "قائمة أوامر محرر محتوى الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:796
+msgid "Clipboard Content Editor Documentation"
+msgstr "دليل استخدام محرر محتوى الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:800
+msgid "Document is not available."
+msgstr "المستند غير متوفر."
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:808
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:825
+msgid "Replace"
+msgstr "استبدال"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:815
+msgid "Source text"
+msgstr "النص المصدر"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:816
+msgid "Replacement text"
+msgstr "نص الاستبدال"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:817
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:979
+msgid "Case sensitive"
+msgstr "مطابقة حالة الأحرف"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:819
+msgid "Replace whole words only, not part of other words"
+msgstr "استبدال الكلمات بالكامل فقط، وليس جزءاً من كلمات أخرى"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:824
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:986
+msgid "Find next"
+msgstr "بحث عن التالي"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:826
+msgid "Replace all"
+msgstr "استبدال الكل"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:860
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:881
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:935
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1016
+msgid "Find text is empty"
+msgstr "نص البحث فارغ"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:871
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:950
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1027
+msgid "Text not found"
+msgstr "لم يتم العثور على النص"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:954
+#, python-brace-format
+msgid "{count} replacements"
+msgstr "{count} عملية استبدال"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:971
+msgid "Find"
+msgstr "بحث"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:978
+msgid "Find what"
+msgstr "البحث عن"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:981
+msgid "Find whole words only, not part of other words"
+msgstr "البحث عن الكلمات بالكامل فقط، وليس جزءاً من كلمات أخرى"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1044
+msgid "Clipboard History"
+msgstr "سجل الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1053
+msgid "Recent clipboard items:"
+msgstr "عناصر الحافظة الأخيرة:"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1062
+msgid "&Action"
+msgstr "إ&جراء"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1089
+msgid "&Restore"
+msgstr "إ&ستعادة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1090
+msgid "&Edit"
+msgstr "ت&عديل"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1092
+msgid "&Delete"
+msgstr "ح&ذف"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1093
+msgid "&Clear All"
+msgstr "مس&ح الكل"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1139
+msgid "Are you sure you want to delete this item?"
+msgstr "هل أنت متأكد من رغبتك في حذف هذا العنصر؟"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1140
+msgid "Confirm Deletion"
+msgstr "تأكيد الحذف"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1155
+msgid "Are you sure you want to clear the entire clipboard history?"
+msgstr "هل أنت متأكد من رغبتك في مسح سجل الحافظة بأكمله؟"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1156
+msgid "Confirm Clear All"
+msgstr "تأكيد مسح الكل"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1171
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1190
+msgid "Default (NVDA Language)"
+msgstr "الافتراضي (لغة NVDA)"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1192
+msgid "Addon Language (requires NVDA restart to fully apply)"
+msgstr "لغة الإضافة (يتطلب إعادة تشغيل NVDA لتطبيقها بالكامل)"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1206
+msgid "Enable &sound"
+msgstr "تمكين ال&صوت"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1214
+msgid "Enable &protect mode (clipboard backup)"
+msgstr "تمكين وضع ال&حماية (النسخ الاحتياطي للحافظة)"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1227
+msgid "Number of backup &levels"
+msgstr "عدد مستويات النسخ الا&حتياطي"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1238
+msgid "10 Items"
+msgstr "10 عناصر"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1238
+msgid "25 Items"
+msgstr "25 عنصرًا"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1238
+msgid "50 Items"
+msgstr "50 عنصرًا"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1238
+msgid "100 Items"
+msgstr "100 عنصر"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1238
+msgid "Unlimited"
+msgstr "غير محدود"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1240
+msgid "Clipboard History Limit"
+msgstr "الحد الأقصى لسجل الحافظة"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1267
+msgid ""
+"Language changed. A restart of NVDA is required to fully apply the new "
+"language. Restart now?"
+msgstr ""
+"تم تغيير اللغة. يتطلب إعادة تشغيل NVDA لتطبيق اللغة الجديدة بالكامل. هل تريد إعادة التشغيل الآن؟"
+
+#: addon\globalPlugins\ClipboardContentEditor\__init__.py:1268
+msgid "Restart Required"
+msgstr "إعادة التشغيل مطلوبة"
+
+#: buildVars.py:14
+msgid ""
+"A powerful clipboard editor and manager for NVDA users. Review, analyze, "
+"edit, and manage clipboard content before pasting. Use Ctrl+Alt+C to "
+"activate the command layer and press F1 to show the list of available "
+"commands."
+msgstr ""
+"محرر ومدير حافظة قوي لمستخدمي NVDA. قم بمراجعة محتوى الحافظة وتحليله وتعديله وإدارته قبل اللصق. استخدم الاختصار Ctrl+Alt+C لتنشيط طبقة الأوامر، واضغط على F1 لعرض قائمة الأوامر المتاحة."
+
+#: buildVars.py:19
 msgid ""
 "- Updated the Ukrainian translation.\n"
 "- No other feature update."
@@ -194,3 +491,39 @@ msgstr ""
 "- تحديث الترجمة الأوكرانية.\n"
 "- لا يوجد تحديث لميزات أخرى."
 
+#~ msgid "Clipboard Content Editor - Installation"
+#~ msgstr "محرر محتوى الحافظة - التثبيت"
+
+#~ msgid "Do you want to continue installation or see what's new first?"
+#~ msgstr "هل تريد متابعة التثبيت أم رؤية ما الجديد أولاً؟"
+
+#~ msgid "&See what's new"
+#~ msgstr "&رؤية ما الجديد"
+
+#~ msgid "&Continue Installation"
+#~ msgstr "&متابعة التثبيت"
+
+#~ msgid ""
+#~ "Clipboard information: {chars} characters, {words} words, {lines} lines"
+#~ msgstr "معلومات الحافظة: {chars} أحرف، {words} كلمات، {lines} أسطر"
+
+#~ msgid "Opens a clipboard editor to modify the current clipboard text."
+#~ msgstr "يفتح محرر الحافظة لتعديل نص الحافظة الحالي."
+
+#~ msgid "Shows information about the current clipboard text."
+#~ msgstr "يعرض معلومات حول نص الحافظة الحالي."
+
+#~ msgid "Restores the previous clipboard content from backup."
+#~ msgstr "يستعيد محتوى الحافظة السابق من النسخة الاحتياطية."
+
+#~ msgid "Keep shortcuts active when buttons are hidden in editor"
+#~ msgstr "إبقاء الاختصارات نشطة عندما تكون الأزرار مخفية في المحرر"
+
+#~ msgid "Enable &information button in editor"
+#~ msgstr "تمكين زر ال&معلومات في المحرر"
+
+#~ msgid "Enable &find button in editor"
+#~ msgstr "تمكين زر ال&بحث في المحرر"
+
+#~ msgid "Enable &replace button in editor"
+#~ msgstr "تمكين زر الا&ستبدال في المحرر"
